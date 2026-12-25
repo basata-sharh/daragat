@@ -41,7 +41,7 @@
   }
   function foot(){
     return '<div class="foot">درجاتك وبياناتك بتظهرلك انت والمستر بس.<br>' +
-      '<a href="#/teacher">دخول المستر</a> · <a href="#/">دخول الطالب</a></div>';
+      '<a href="#/teacher">دخول المستر</a> · <a href="#/">دخول الطالب</a> · <a href="privacy.html">الخصوصية</a></div>';
   }
 
   /* ---------- student ---------- */
